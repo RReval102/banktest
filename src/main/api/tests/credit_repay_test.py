@@ -67,4 +67,4 @@ class TestCreditRepay:
 
         assert (
             transaction_from_db is None
-        ), "Ошибка "
+        ), "Ошибка"
